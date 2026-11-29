@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-11-29T14:10:13.754Z",
-  "total": 2934,
+  "generatedAt": "2026-11-29T15:35:44.688Z",
+  "total": 2935,
   "clipSync": {
-    "recentSyncedAt": "2026-11-29T14:10:12.344Z"
+    "recentSyncedAt": "2026-11-29T15:35:43.116Z"
   },
   "clips": [
+    {
+      "id": "TenuousEncouragingWalrusJonCarnage-vMwEyjKDLXfBEOpF",
+      "url": "https://www.twitch.tv/rukalun/clip/TenuousEncouragingWalrusJonCarnage-vMwEyjKDLXfBEOpF",
+      "title": "やばーい！",
+      "creator": "ごはんたべ太",
+      "gameName": "R.E.P.O.",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cb8737e8-d04b-47b0-93fc-28fb01e4ed50/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-11-29T15:24:57.000Z",
+      "views": 5
+    },
     {
       "id": "AnnoyingCrowdedArugulaDansGame-DjAKf1OJXKXA8GY9",
       "url": "https://www.twitch.tv/rukalun/clip/AnnoyingCrowdedArugulaDansGame-DjAKf1OJXKXA8GY9",
