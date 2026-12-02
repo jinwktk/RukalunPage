@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-01T07:38:27.531Z",
-  "total": 2937,
+  "generatedAt": "2026-12-02T16:21:28.833Z",
+  "total": 2938,
   "clipSync": {
-    "recentSyncedAt": "2026-12-01T07:38:26.376Z"
+    "recentSyncedAt": "2026-12-02T16:21:27.395Z"
   },
   "clips": [
+    {
+      "id": "DullModernBatHeyGuys-spBYjqUs39ELdUc2",
+      "url": "https://www.twitch.tv/rukalun/clip/DullModernBatHeyGuys-spBYjqUs39ELdUc2",
+      "title": "あたまマイナス",
+      "creator": "かじまる",
+      "gameName": "R.E.P.O.",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/5f3ea469-35ce-41dd-bee8-c2d5e416fcd1/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-02T16:07:08.000Z",
+      "views": 2
+    },
     {
       "id": "HappyAmazonianBaguetteDxCat-_3aAgZ8LvMkUoW27",
       "url": "https://www.twitch.tv/rukalun/clip/HappyAmazonianBaguetteDxCat-_3aAgZ8LvMkUoW27",
