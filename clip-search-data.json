@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-03T16:00:05.469Z",
-  "total": 2941,
+  "generatedAt": "2026-12-04T02:51:35.007Z",
+  "total": 2942,
   "clipSync": {
-    "recentSyncedAt": "2026-12-03T16:00:03.744Z"
+    "recentSyncedAt": "2026-12-04T02:51:33.920Z"
   },
   "clips": [
+    {
+      "id": "SpeedyHonorableOilEleGiggle-q3sdjnDh-LMLp1A0",
+      "url": "https://www.twitch.tv/rukalun/clip/SpeedyHonorableOilEleGiggle-q3sdjnDh-LMLp1A0",
+      "title": "うおぉぉぉ！",
+      "creator": "かじまる",
+      "gameName": "R.E.P.O.",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4d44ffd8-492d-41fc-81da-a3bbee1a25c8/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-03T16:18:42.000Z",
+      "views": 1
+    },
     {
       "id": "AttractiveFreezingGuanacoANELE-RJeLGV07VQuyBurk",
       "url": "https://www.twitch.tv/rukalun/clip/AttractiveFreezingGuanacoANELE-RJeLGV07VQuyBurk",
@@ -13,7 +23,7 @@
       "gameName": "R.E.P.O.",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7e642feb-e91b-45ea-9158-45e4863c79f4/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-03T15:50:10.000Z",
-      "views": 1
+      "views": 6
     },
     {
       "id": "SleepySparklyKathyDBstyle-8nvYSUFJ8vvaqXxG",
@@ -23,7 +33,7 @@
       "gameName": "R.E.P.O.",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2179d035-a116-45c9-a150-cf1c80203257/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-03T15:43:04.000Z",
-      "views": 2
+      "views": 10
     },
     {
       "id": "DeafInventiveOtterSoBayed-kvTq_uSi2TEGGF0Q",
@@ -93,7 +103,7 @@
       "gameName": "Just Chatting",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4a1ae0ce-98b0-4197-8236-aa6f0ed3fb10/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-11-27T16:41:29.000Z",
-      "views": 10
+      "views": 13
     },
     {
       "id": "RelentlessDullSlothNerfRedBlaster-rAWDYB6gt02aR_Ot",
@@ -28573,7 +28583,7 @@
       "gameName": "League of Legends",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bd563b32-b2f4-4cf6-9a7e-9641be96cb9c/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2017-12-13T11:59:55.000Z",
-      "views": 2457
+      "views": 2458
     },
     {
       "id": "HotApatheticNightingaleFeelsBadMan",
