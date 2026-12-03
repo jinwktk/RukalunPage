@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-03T15:56:19.456Z",
-  "total": 2940,
+  "generatedAt": "2026-12-03T16:00:05.469Z",
+  "total": 2941,
   "clipSync": {
-    "recentSyncedAt": "2026-12-03T15:56:18.095Z"
+    "recentSyncedAt": "2026-12-03T16:00:03.744Z"
   },
   "clips": [
+    {
+      "id": "AttractiveFreezingGuanacoANELE-RJeLGV07VQuyBurk",
+      "url": "https://www.twitch.tv/rukalun/clip/AttractiveFreezingGuanacoANELE-RJeLGV07VQuyBurk",
+      "title": "間違えたbot",
+      "creator": "かじまる",
+      "gameName": "R.E.P.O.",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7e642feb-e91b-45ea-9158-45e4863c79f4/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-03T15:50:10.000Z",
+      "views": 1
+    },
     {
       "id": "SleepySparklyKathyDBstyle-8nvYSUFJ8vvaqXxG",
       "url": "https://www.twitch.tv/rukalun/clip/SleepySparklyKathyDBstyle-8nvYSUFJ8vvaqXxG",
