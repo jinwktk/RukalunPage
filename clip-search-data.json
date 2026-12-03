@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-03T15:23:30.976Z",
-  "total": 2939,
+  "generatedAt": "2026-12-03T15:56:19.456Z",
+  "total": 2940,
   "clipSync": {
-    "recentSyncedAt": "2026-12-03T15:23:29.674Z"
+    "recentSyncedAt": "2026-12-03T15:56:18.095Z"
   },
   "clips": [
+    {
+      "id": "SleepySparklyKathyDBstyle-8nvYSUFJ8vvaqXxG",
+      "url": "https://www.twitch.tv/rukalun/clip/SleepySparklyKathyDBstyle-8nvYSUFJ8vvaqXxG",
+      "title": "やばい素材 NEW",
+      "creator": "かじまる",
+      "gameName": "R.E.P.O.",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2179d035-a116-45c9-a150-cf1c80203257/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-03T15:43:04.000Z",
+      "views": 2
+    },
     {
       "id": "DeafInventiveOtterSoBayed-kvTq_uSi2TEGGF0Q",
       "url": "https://www.twitch.tv/rukalun/clip/DeafInventiveOtterSoBayed-kvTq_uSi2TEGGF0Q",
