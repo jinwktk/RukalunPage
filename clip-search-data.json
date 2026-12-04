@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-04T02:51:35.007Z",
-  "total": 2942,
+  "generatedAt": "2026-12-04T11:44:31.011Z",
+  "total": 2943,
   "clipSync": {
-    "recentSyncedAt": "2026-12-04T02:51:33.920Z"
+    "recentSyncedAt": "2026-12-04T11:44:29.648Z"
   },
   "clips": [
+    {
+      "id": "BigWrongQuailCoolStoryBob-g_jkSgo-N4YOpyxq",
+      "url": "https://www.twitch.tv/rukalun/clip/BigWrongQuailCoolStoryBob-g_jkSgo-N4YOpyxq",
+      "title": "はぐち10くらい",
+      "creator": "バルス9029",
+      "gameName": "Overwatch",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8374d321-4e1b-4c76-80fc-0a7f40ff5246/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-04T05:45:04.000Z",
+      "views": 10
+    },
     {
       "id": "SpeedyHonorableOilEleGiggle-q3sdjnDh-LMLp1A0",
       "url": "https://www.twitch.tv/rukalun/clip/SpeedyHonorableOilEleGiggle-q3sdjnDh-LMLp1A0",
