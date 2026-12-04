@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-04T11:44:31.011Z",
-  "total": 2943,
+  "generatedAt": "2026-12-04T16:10:49.468Z",
+  "total": 2944,
   "clipSync": {
-    "recentSyncedAt": "2026-12-04T11:44:29.648Z"
+    "recentSyncedAt": "2026-12-04T16:10:48.062Z"
   },
   "clips": [
+    {
+      "id": "CourageousUnusualPterodactylBudBlast-q5D-abAATSETiEf1",
+      "url": "https://www.twitch.tv/rukalun/clip/CourageousUnusualPterodactylBudBlast-q5D-abAATSETiEf1",
+      "title": "1",
+      "creator": "tamamo_silver",
+      "gameName": "Overwatch",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/460a9b84-f7ac-430d-8f9d-0041cd20a24b/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-04T16:08:34.000Z",
+      "views": 1
+    },
     {
       "id": "BigWrongQuailCoolStoryBob-g_jkSgo-N4YOpyxq",
       "url": "https://www.twitch.tv/rukalun/clip/BigWrongQuailCoolStoryBob-g_jkSgo-N4YOpyxq",
