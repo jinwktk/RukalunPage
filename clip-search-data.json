@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-16T09:19:34.861Z",
-  "total": 2956,
+  "generatedAt": "2026-12-16T22:00:20.092Z",
+  "total": 2957,
   "clipSync": {
-    "recentSyncedAt": "2026-12-16T09:19:33.542Z"
+    "recentSyncedAt": "2026-12-16T22:00:18.371Z"
   },
   "clips": [
+    {
+      "id": "CrypticSillyWoodcockPanicVis-2QhLFo0m3O6yoFyx",
+      "url": "https://www.twitch.tv/rukalun/clip/CrypticSillyWoodcockPanicVis-2QhLFo0m3O6yoFyx",
+      "title": "るっk",
+      "creator": "kojiyamamoto",
+      "gameName": "Just Chatting",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62c8d7e3-62eb-410b-ae7f-3bd5463147f3/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-16T21:59:05.000Z",
+      "views": 1
+    },
     {
       "id": "EagerHelplessCougarNononoCat-X1faBGLxMge7I35q",
       "url": "https://www.twitch.tv/rukalun/clip/EagerHelplessCougarNononoCat-X1faBGLxMge7I35q",
