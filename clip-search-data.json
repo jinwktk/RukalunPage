@@ -1,20 +1,10 @@
 {
-  "generatedAt": "2026-12-16T22:00:20.092Z",
-  "total": 2957,
+  "generatedAt": "2026-12-17T09:20:47.275Z",
+  "total": 2954,
   "clipSync": {
-    "recentSyncedAt": "2026-12-16T22:00:18.371Z"
+    "recentSyncedAt": "2026-12-17T09:20:46.170Z"
   },
   "clips": [
-    {
-      "id": "CrypticSillyWoodcockPanicVis-2QhLFo0m3O6yoFyx",
-      "url": "https://www.twitch.tv/rukalun/clip/CrypticSillyWoodcockPanicVis-2QhLFo0m3O6yoFyx",
-      "title": "るっk",
-      "creator": "kojiyamamoto",
-      "gameName": "Just Chatting",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/62c8d7e3-62eb-410b-ae7f-3bd5463147f3/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "createdAt": "2026-12-16T21:59:05.000Z",
-      "views": 1
-    },
     {
       "id": "EagerHelplessCougarNononoCat-X1faBGLxMge7I35q",
       "url": "https://www.twitch.tv/rukalun/clip/EagerHelplessCougarNononoCat-X1faBGLxMge7I35q",
@@ -23,7 +13,7 @@
       "gameName": "Overwatch",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/91255470-f906-4f2e-9040-1bc378f43eea/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-15T16:28:15.000Z",
-      "views": 20
+      "views": 30
     },
     {
       "id": "BusyYummySparrowCclamChamp-zi4I4NqVAgznZI0T",
@@ -33,7 +23,7 @@
       "gameName": "Path of Exile 2",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/59aa43f4-0be0-400e-a258-4ac1a84dafdd/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-14T08:38:20.000Z",
-      "views": 29
+      "views": 30
     },
     {
       "id": "GleamingBravePepperoniTTours-bAi1Fb6HPWoql8p_",
@@ -43,7 +33,7 @@
       "gameName": "Just Chatting",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/51e6d045-273c-4800-8ca7-0ce1d56bb1fa/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-14T08:16:43.000Z",
-      "views": 11
+      "views": 12
     },
     {
       "id": "GiftedLuckyKleePoooound-j9fNrMeXZFj_FAHl",
@@ -53,7 +43,7 @@
       "gameName": "Path of Exile 2",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2c567ccd-958c-4995-9215-5238ab9f8dca/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-13T01:22:59.000Z",
-      "views": 18
+      "views": 20
     },
     {
       "id": "CrunchyFrailMarrowDoggo-4atlCd4rLxVFCg30",
@@ -63,7 +53,7 @@
       "gameName": "Overwatch",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ad4a0815-fcf9-4a79-8f39-bf20c26def5b/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-12T16:03:57.000Z",
-      "views": 36
+      "views": 40
     },
     {
       "id": "FragileZealousArugulaSuperVinlin-SeXnhrYeFqmQzqBS",
@@ -113,7 +103,7 @@
       "gameName": "Just Chatting",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/618e4c47-1e45-43c6-8985-61bdae00d178/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-07T19:23:57.000Z",
-      "views": 37
+      "views": 38
     },
     {
       "id": "FuriousBrightAirGuitarKappaClaus-x6fL8dg68VMq4nxu",
@@ -17836,16 +17826,6 @@
       "views": 24
     },
     {
-      "id": "SourShinyBisonBlargNaut-yPXH00Mu5MdTlbBU",
-      "url": "https://www.twitch.tv/rukalun/clip/SourShinyBisonBlargNaut-yPXH00Mu5MdTlbBU",
-      "title": "w",
-      "creator": "Ayystar",
-      "gameName": "Apex Legends",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/b8beeb96-26ef-47d2-ac28-2fa5fb6ff942/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "createdAt": "2022-02-08T01:52:02.000Z",
-      "views": 13
-    },
-    {
       "id": "PoisedCrypticMosquitoBuddhaBar-oMTxIpaMXr12DhGF",
       "url": "https://www.twitch.tv/rukalun/clip/PoisedCrypticMosquitoBuddhaBar-oMTxIpaMXr12DhGF",
       "title": "転生したらるっかだった件についてシーズン１(｡´◕ω◕｀｡)半分上映",
@@ -23443,7 +23423,7 @@
       "gameName": "League of Legends",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/f5f6e251-010e-4cb7-ae19-90bb1f810409/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2019-10-26T22:44:16.000Z",
-      "views": 227
+      "views": 228
     },
     {
       "id": "StupidAnimatedMarrowTBCheesePull",
@@ -23614,16 +23594,6 @@
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/85c1715a-cd44-4d1b-ba4d-bacf13f716d1/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2019-08-29T17:36:28.000Z",
       "views": 9
-    },
-    {
-      "id": "CaringAffluentCrabPanicBasket",
-      "url": "https://www.twitch.tv/rukalun/clip/CaringAffluentCrabPanicBasket",
-      "title": "APEXごーるどなりたい(｡´◕ω◕｀｡)RANK",
-      "creator": "Ayystar",
-      "gameName": "Apex Legends",
-      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/14550899-e8d4-4578-9bd2-320512111666/landscape/thumb/thumb-0000000000-480x272.jpg",
-      "createdAt": "2019-08-29T17:15:23.000Z",
-      "views": 11
     },
     {
       "id": "MagnificentFairCardKlappa",
@@ -28733,7 +28703,7 @@
       "gameName": "League of Legends",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bd563b32-b2f4-4cf6-9a7e-9641be96cb9c/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2017-12-13T11:59:55.000Z",
-      "views": 2460
+      "views": 2461
     },
     {
       "id": "HotApatheticNightingaleFeelsBadMan",
