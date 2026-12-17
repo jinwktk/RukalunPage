@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-17T09:20:47.275Z",
-  "total": 2954,
+  "generatedAt": "2026-12-18T09:21:18.257Z",
+  "total": 2955,
   "clipSync": {
-    "recentSyncedAt": "2026-12-17T09:20:46.170Z"
+    "recentSyncedAt": "2026-12-18T09:21:17.107Z"
   },
   "clips": [
+    {
+      "id": "PunchyVibrantKoupreyOSsloth-_Npou6Z87hVjS3cG",
+      "url": "https://www.twitch.tv/rukalun/clip/PunchyVibrantKoupreyOSsloth-_Npou6Z87hVjS3cG",
+      "title": "あぁッ　あぁんやばい/// あぁッでちゃうッ///♡",
+      "creator": "かのんのん",
+      "gameName": "Path of Exile 2",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/67fe2c28-d7bd-4ebb-b761-73ecf780077e/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-17T13:30:06.000Z",
+      "views": 19
+    },
     {
       "id": "EagerHelplessCougarNononoCat-X1faBGLxMge7I35q",
       "url": "https://www.twitch.tv/rukalun/clip/EagerHelplessCougarNononoCat-X1faBGLxMge7I35q",
@@ -13,7 +23,7 @@
       "gameName": "Overwatch",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/91255470-f906-4f2e-9040-1bc378f43eea/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-15T16:28:15.000Z",
-      "views": 30
+      "views": 36
     },
     {
       "id": "BusyYummySparrowCclamChamp-zi4I4NqVAgznZI0T",
@@ -23,7 +33,7 @@
       "gameName": "Path of Exile 2",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/59aa43f4-0be0-400e-a258-4ac1a84dafdd/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-14T08:38:20.000Z",
-      "views": 30
+      "views": 33
     },
     {
       "id": "GleamingBravePepperoniTTours-bAi1Fb6HPWoql8p_",
@@ -33,7 +43,7 @@
       "gameName": "Just Chatting",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/51e6d045-273c-4800-8ca7-0ce1d56bb1fa/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-14T08:16:43.000Z",
-      "views": 12
+      "views": 13
     },
     {
       "id": "GiftedLuckyKleePoooound-j9fNrMeXZFj_FAHl",
@@ -43,7 +53,7 @@
       "gameName": "Path of Exile 2",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2c567ccd-958c-4995-9215-5238ab9f8dca/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-13T01:22:59.000Z",
-      "views": 20
+      "views": 21
     },
     {
       "id": "CrunchyFrailMarrowDoggo-4atlCd4rLxVFCg30",
@@ -53,7 +63,7 @@
       "gameName": "Overwatch",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ad4a0815-fcf9-4a79-8f39-bf20c26def5b/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-12T16:03:57.000Z",
-      "views": 40
+      "views": 44
     },
     {
       "id": "FragileZealousArugulaSuperVinlin-SeXnhrYeFqmQzqBS",
@@ -63,7 +73,7 @@
       "gameName": "Just Chatting",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7dda064d-a22d-4ca5-aa1e-7d186e31198a/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-10T08:07:19.000Z",
-      "views": 9
+      "views": 10
     },
     {
       "id": "GoodFlirtyPlumberBloodTrail-3OGyHyWvDxh4IbeO",
@@ -73,7 +83,7 @@
       "gameName": "Overwatch",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/bce6347c-ab5c-4fd7-aa48-5cca3b81a93c/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-10T05:27:49.000Z",
-      "views": 13
+      "views": 14
     },
     {
       "id": "AverageAthleticCamelFreakinStinkin-FY8LpPMoueruA5Qq",
@@ -83,7 +93,7 @@
       "gameName": "Overwatch",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/05b5ffde-ef0b-44a2-9b2b-5e89a9c9b891/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-10T03:21:20.000Z",
-      "views": 9
+      "views": 10
     },
     {
       "id": "EmpathicAlertPieUnSane-xu4qt5oeiXFSnK4_",
@@ -93,7 +103,7 @@
       "gameName": "Just Chatting",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/ba96b6d8-a0f8-4cfb-8dfd-f6e3846c1cb5/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-09T12:44:12.000Z",
-      "views": 25
+      "views": 26
     },
     {
       "id": "OddVivaciousAlbatrossRaccAttack-4UoKi0OfQYY9izRc",
@@ -103,7 +113,7 @@
       "gameName": "Just Chatting",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/618e4c47-1e45-43c6-8985-61bdae00d178/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-07T19:23:57.000Z",
-      "views": 38
+      "views": 39
     },
     {
       "id": "FuriousBrightAirGuitarKappaClaus-x6fL8dg68VMq4nxu",
@@ -113,7 +123,7 @@
       "gameName": "R.E.P.O.",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/3fd4e713-6fe6-450d-b64e-6055ebfbabaa/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-06T06:34:29.000Z",
-      "views": 2
+      "views": 3
     },
     {
       "id": "SavageImpartialReubenBloodTrail-mS3_xCAyBOCZqXIk",
@@ -123,7 +133,7 @@
       "gameName": "R.E.P.O.",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d331d589-7002-46fa-be5a-e2cb5acb6148/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-06T06:31:41.000Z",
-      "views": 10
+      "views": 11
     },
     {
       "id": "SmallWonderfulBisonTTours-p-_qsGCsP0kjbJi3",
@@ -133,7 +143,7 @@
       "gameName": "Overwatch",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1b95b347-cf09-4c54-8495-17b488ba687d/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-04T16:11:07.000Z",
-      "views": 24
+      "views": 25
     },
     {
       "id": "CourageousUnusualPterodactylBudBlast-q5D-abAATSETiEf1",
@@ -143,7 +153,7 @@
       "gameName": "Overwatch",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/460a9b84-f7ac-430d-8f9d-0041cd20a24b/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-04T16:08:34.000Z",
-      "views": 4
+      "views": 5
     },
     {
       "id": "BigWrongQuailCoolStoryBob-g_jkSgo-N4YOpyxq",
@@ -153,7 +163,7 @@
       "gameName": "Overwatch",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8374d321-4e1b-4c76-80fc-0a7f40ff5246/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-04T05:45:04.000Z",
-      "views": 18
+      "views": 19
     },
     {
       "id": "SpeedyHonorableOilEleGiggle-q3sdjnDh-LMLp1A0",
@@ -163,7 +173,7 @@
       "gameName": "R.E.P.O.",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/4d44ffd8-492d-41fc-81da-a3bbee1a25c8/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-03T16:18:42.000Z",
-      "views": 2
+      "views": 3
     },
     {
       "id": "AttractiveFreezingGuanacoANELE-RJeLGV07VQuyBurk",
@@ -173,7 +183,7 @@
       "gameName": "R.E.P.O.",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/7e642feb-e91b-45ea-9158-45e4863c79f4/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-03T15:50:10.000Z",
-      "views": 6
+      "views": 7
     },
     {
       "id": "SleepySparklyKathyDBstyle-8nvYSUFJ8vvaqXxG",
@@ -183,7 +193,7 @@
       "gameName": "R.E.P.O.",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/2179d035-a116-45c9-a150-cf1c80203257/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-03T15:43:04.000Z",
-      "views": 18
+      "views": 19
     },
     {
       "id": "DeafInventiveOtterSoBayed-kvTq_uSi2TEGGF0Q",
@@ -193,7 +203,7 @@
       "gameName": "R.E.P.O.",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6f809a95-c9a2-4a5b-acde-9e65e8a3f91a/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-02T21:28:45.000Z",
-      "views": 2
+      "views": 3
     },
     {
       "id": "DullModernBatHeyGuys-spBYjqUs39ELdUc2",
@@ -9873,7 +9883,7 @@
       "gameName": "FINAL FANTASY XIV ONLINE",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/0ba1fcbc-dfac-4b8c-853f-d7f974133526/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2024-07-25T15:50:26.000Z",
-      "views": 3794
+      "views": 3795
     },
     {
       "id": "ManlyAgitatedFloofShazBotstix-yDBJZNQQu5Ndo3TN",
@@ -12133,7 +12143,7 @@
       "gameName": "FINAL FANTASY XIV ONLINE",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/907f4bc3-b690-427e-9ab2-9c32cc2ae90d/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2024-02-23T19:42:59.000Z",
-      "views": 3674
+      "views": 3675
     },
     {
       "id": "ShortBitterDumplingsBleedPurple-U1Zy4526dG23Y4Xj",
@@ -28753,7 +28763,7 @@
       "gameName": "League of Legends",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/cac0cdcc-cc66-4fed-b583-c71b812e5090/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2017-12-11T23:06:06.000Z",
-      "views": 4807
+      "views": 4808
     },
     {
       "id": "AdventurousColdbloodedVelociraptorCharlietheUnicorn",
