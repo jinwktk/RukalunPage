@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-19T00:02:24.211Z",
-  "total": 2956,
+  "generatedAt": "2026-12-19T02:50:24.242Z",
+  "total": 2957,
   "clipSync": {
-    "recentSyncedAt": "2026-12-19T00:02:22.699Z"
+    "recentSyncedAt": "2026-12-19T02:50:22.771Z"
   },
   "clips": [
+    {
+      "id": "SarcasticInterestingClipsmomTTours-nnh08PoWi963YHWP",
+      "url": "https://www.twitch.tv/rukalun/clip/SarcasticInterestingClipsmomTTours-nnh08PoWi963YHWP",
+      "title": "一般通過よちよちまなD",
+      "creator": "江夏ちゃん大先生",
+      "gameName": "R.E.P.O.",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/1ec2ec6e-4ba7-4132-b6c6-dca7f1a8aedf/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-19T02:47:09.000Z",
+      "views": 1
+    },
     {
       "id": "MildSlipperySparrowDancingBaby-sFZ4Z8G1hlZpRp-m",
       "url": "https://www.twitch.tv/rukalun/clip/MildSlipperySparrowDancingBaby-sFZ4Z8G1hlZpRp-m",
@@ -13,7 +23,7 @@
       "gameName": "Overwatch",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d87c9bb1-ee48-41e5-858f-af61abe0d484/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-18T23:32:47.000Z",
-      "views": 7
+      "views": 8
     },
     {
       "id": "PunchyVibrantKoupreyOSsloth-_Npou6Z87hVjS3cG",
