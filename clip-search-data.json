@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-24T12:03:42.738Z",
-  "total": 2964,
+  "generatedAt": "2026-12-24T13:36:16.407Z",
+  "total": 2965,
   "clipSync": {
-    "recentSyncedAt": "2026-12-24T12:03:41.074Z"
+    "recentSyncedAt": "2026-12-24T13:36:15.028Z"
   },
   "clips": [
+    {
+      "id": "ObliqueFrailOrangeFreakinStinkin-flO3BmIH9ECxu8LV",
+      "url": "https://www.twitch.tv/rukalun/clip/ObliqueFrailOrangeFreakinStinkin-flO3BmIH9ECxu8LV",
+      "title": "butalun",
+      "creator": "muinemui",
+      "gameName": "Dragon Quest I & II HD-2D Remake",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/108e3c47-eca6-4ca2-bef4-da68751f1fa6/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-24T13:24:00.000Z",
+      "views": 2
+    },
     {
       "id": "GloriousBetterPonyDoritosChip-Dll3jeQsCcgdtdrq",
       "url": "https://www.twitch.tv/rukalun/clip/GloriousBetterPonyDoritosChip-Dll3jeQsCcgdtdrq",
