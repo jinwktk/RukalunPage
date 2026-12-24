@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-24T05:40:51.638Z",
-  "total": 2963,
+  "generatedAt": "2026-12-24T12:03:42.738Z",
+  "total": 2964,
   "clipSync": {
-    "recentSyncedAt": "2026-12-24T05:40:50.129Z"
+    "recentSyncedAt": "2026-12-24T12:03:41.074Z"
   },
   "clips": [
+    {
+      "id": "GloriousBetterPonyDoritosChip-Dll3jeQsCcgdtdrq",
+      "url": "https://www.twitch.tv/rukalun/clip/GloriousBetterPonyDoritosChip-Dll3jeQsCcgdtdrq",
+      "title": "パンツみえた",
+      "creator": "かのんのん",
+      "gameName": "Just Chatting",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/31727261-fd3e-4bd3-aa3b-2393f7844b58/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-24T06:00:28.000Z",
+      "views": 43
+    },
     {
       "id": "SmallHeartlessSnoodFUNgineer-5b7MP1OX4ZC-TQzE",
       "url": "https://www.twitch.tv/rukalun/clip/SmallHeartlessSnoodFUNgineer-5b7MP1OX4ZC-TQzE",
@@ -13,7 +23,7 @@
       "gameName": "Just Chatting",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e25d1f22-2492-4098-b1c8-c2bc4936197c/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-24T05:36:10.000Z",
-      "views": 1
+      "views": 6
     },
     {
       "id": "AffluentCrispyNostrilWOOP-2OyWC1EPVv1R4B60",
