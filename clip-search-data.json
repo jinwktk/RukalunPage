@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-23T13:42:04.155Z",
-  "total": 2962,
+  "generatedAt": "2026-12-24T05:40:51.638Z",
+  "total": 2963,
   "clipSync": {
-    "recentSyncedAt": "2026-12-23T13:42:02.808Z"
+    "recentSyncedAt": "2026-12-24T05:40:50.129Z"
   },
   "clips": [
+    {
+      "id": "SmallHeartlessSnoodFUNgineer-5b7MP1OX4ZC-TQzE",
+      "url": "https://www.twitch.tv/rukalun/clip/SmallHeartlessSnoodFUNgineer-5b7MP1OX4ZC-TQzE",
+      "title": "めでいくりすます～ポン！",
+      "creator": "当店1やんす",
+      "gameName": "Just Chatting",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/e25d1f22-2492-4098-b1c8-c2bc4936197c/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-24T05:36:10.000Z",
+      "views": 1
+    },
     {
       "id": "AffluentCrispyNostrilWOOP-2OyWC1EPVv1R4B60",
       "url": "https://www.twitch.tv/rukalun/clip/AffluentCrispyNostrilWOOP-2OyWC1EPVv1R4B60",
