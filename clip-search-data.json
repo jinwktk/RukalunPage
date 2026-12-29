@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-29T01:10:52.963Z",
-  "total": 2971,
+  "generatedAt": "2026-12-29T04:58:13.709Z",
+  "total": 2972,
   "clipSync": {
-    "recentSyncedAt": "2026-12-29T01:10:51.422Z"
+    "recentSyncedAt": "2026-12-29T04:58:12.200Z"
   },
   "clips": [
+    {
+      "id": "CleverSleepyCrowSquadGoals-dKmh5Xj4mmbDoM9f",
+      "url": "https://www.twitch.tv/rukalun/clip/CleverSleepyCrowSquadGoals-dKmh5Xj4mmbDoM9f",
+      "title": "立てない 繋ぐ あいーん",
+      "creator": "かじまる",
+      "gameName": "Overwatch",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/6fdc9a73-f8fe-40f3-b19c-9c63f8da85e2/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-29T01:48:09.000Z",
+      "views": 11
+    },
     {
       "id": "BlithePeacefulJayDxAbomb-rTArVetcIT2dO_qJ",
       "url": "https://www.twitch.tv/rukalun/clip/BlithePeacefulJayDxAbomb-rTArVetcIT2dO_qJ",
@@ -13,7 +23,7 @@
       "gameName": "Just Chatting",
       "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/84180592-6905-4307-a5f9-d1b6d6dba288/landscape/thumb/thumb-0000000000-480x272.jpg",
       "createdAt": "2026-12-29T01:07:40.000Z",
-      "views": 1
+      "views": 3
     },
     {
       "id": "MiniatureSecretiveThymeGrammarKing-w8SAEGdx5LPkn6Gx",
