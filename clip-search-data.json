@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2026-12-29T04:58:13.709Z",
-  "total": 2972,
+  "generatedAt": "2026-12-29T15:00:03.878Z",
+  "total": 2973,
   "clipSync": {
-    "recentSyncedAt": "2026-12-29T04:58:12.200Z"
+    "recentSyncedAt": "2026-12-29T15:00:02.343Z"
   },
   "clips": [
+    {
+      "id": "CallousAntsyAppleTBTacoRight-DFz0zmKlSwDQSAGl",
+      "url": "https://www.twitch.tv/rukalun/clip/CallousAntsyAppleTBTacoRight-DFz0zmKlSwDQSAGl",
+      "title": "ご飯食べすぎたるっか",
+      "creator": "当店1やんす",
+      "gameName": "R.E.P.O.",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/d3ad92c9-3a1a-403f-bdbb-2cdae1d4eb4f/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2026-12-29T14:53:00.000Z",
+      "views": 1
+    },
     {
       "id": "CleverSleepyCrowSquadGoals-dKmh5Xj4mmbDoM9f",
       "url": "https://www.twitch.tv/rukalun/clip/CleverSleepyCrowSquadGoals-dKmh5Xj4mmbDoM9f",
