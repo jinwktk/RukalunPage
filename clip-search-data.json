@@ -1,10 +1,20 @@
 {
-  "generatedAt": "2027-01-01T23:45:43.700Z",
-  "total": 2978,
+  "generatedAt": "2027-01-02T12:40:22.734Z",
+  "total": 2979,
   "clipSync": {
-    "recentSyncedAt": "2027-01-01T23:45:42.265Z"
+    "recentSyncedAt": "2027-01-02T12:40:21.205Z"
   },
   "clips": [
+    {
+      "id": "AmorphousFunnyDogItsBoshyTime-U_AiQxg-GnZEUZkZ",
+      "url": "https://www.twitch.tv/rukalun/clip/AmorphousFunnyDogItsBoshyTime-U_AiQxg-GnZEUZkZ",
+      "title": "もろだしるん",
+      "creator": "muinemui",
+      "gameName": "Just Chatting",
+      "thumbnailUrl": "https://static-cdn.jtvnw.net/twitch-video-assets/twitch-vap-video-assets-prod-us-west-2/8a2b4a03-31a2-4234-8dba-bb1cf321f6d9/landscape/thumb/thumb-0000000000-480x272.jpg",
+      "createdAt": "2027-01-02T11:54:02.000Z",
+      "views": 5
+    },
     {
       "id": "RoundNurturingLobsterShadyLulu-3x_FpJknoLqbO1Fu",
       "url": "https://www.twitch.tv/rukalun/clip/RoundNurturingLobsterShadyLulu-3x_FpJknoLqbO1Fu",
